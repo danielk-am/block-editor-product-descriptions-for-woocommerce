@@ -20,6 +20,14 @@
 
 defined( 'ABSPATH' ) || exit;
 
+// WooCommerce compatibility declarations. plugins_loaded is required so the
+// HPOS declaration registers regardless of plugin activation order.
+add_action( 'plugins_loaded', static function () {
+	if ( class_exists( \Automattic\WooCommerce\Utilities\FeaturesUtil::class ) ) {
+		\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'custom_order_tables', __FILE__, true );
+	}
+}, 20 );
+
 define( 'PDBLOCKS_VERSION', '1.1.4' );
 define( 'PDBLOCKS_PLUGIN_FILE', __FILE__ );
 
