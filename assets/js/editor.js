@@ -187,7 +187,7 @@
 								role: 'toolbar',
 								'aria-label': __(
 									'Editor tools',
-									'alkamy-product-descriptions-for-woocommerce'
+									'block-editor-product-descriptions-for-woocommerce'
 								),
 							},
 							el( Inserter, {
@@ -200,7 +200,7 @@
 										icon: inserterIcon,
 										label: __(
 											'Add block',
-											'alkamy-product-descriptions-for-woocommerce'
+											'block-editor-product-descriptions-for-woocommerce'
 										),
 										'aria-expanded': isOpen,
 										onClick: onToggle,
@@ -210,7 +210,7 @@
 							el( Button, {
 								size: 'compact',
 								icon: wp.i18n.isRTL() ? redoIcon : undoIcon,
-								label: __( 'Undo', 'alkamy-product-descriptions-for-woocommerce' ),
+								label: __( 'Undo', 'block-editor-product-descriptions-for-woocommerce' ),
 								onClick: history.undo,
 								disabled: ! history.hasUndo,
 								accessibleWhenDisabled: true,
@@ -218,14 +218,14 @@
 							el( Button, {
 								size: 'compact',
 								icon: wp.i18n.isRTL() ? undoIcon : redoIcon,
-								label: __( 'Redo', 'alkamy-product-descriptions-for-woocommerce' ),
+								label: __( 'Redo', 'block-editor-product-descriptions-for-woocommerce' ),
 								onClick: history.redo,
 								disabled: ! history.hasRedo,
 								accessibleWhenDisabled: true,
 							} ),
 							ListView && el( Button, {
 								icon: listViewIcon,
-								label: __( 'List View', 'alkamy-product-descriptions-for-woocommerce' ),
+								label: __( 'List View', 'block-editor-product-descriptions-for-woocommerce' ),
 								isPressed: panel === 'list',
 								'aria-expanded': panel === 'list',
 								onClick: () => setPanel( panel === 'list' ? null : 'list' ),
@@ -241,7 +241,7 @@
 								icon: wp.i18n.isRTL() ? leftSidebarIcon : rightSidebarIcon,
 								label: __(
 									'Block settings',
-									'alkamy-product-descriptions-for-woocommerce'
+									'block-editor-product-descriptions-for-woocommerce'
 								),
 								isPressed: panel === 'settings',
 								'aria-expanded': panel === 'settings',
@@ -253,7 +253,7 @@
 							{ className: 'pdblocks__body' },
 						panel === 'list' && el(
 							'div',
-							{ className: 'pdblocks__outline', role: 'region', 'aria-label': __( 'List View', 'alkamy-product-descriptions-for-woocommerce' ) },
+							{ className: 'pdblocks__outline', role: 'region', 'aria-label': __( 'List View', 'block-editor-product-descriptions-for-woocommerce' ) },
 							el( ListView, { isExpanded: true } )
 						),
 							el(
@@ -288,7 +288,7 @@
 										role: 'region',
 										'aria-label': __(
 											'Block settings',
-											'alkamy-product-descriptions-for-woocommerce'
+											'block-editor-product-descriptions-for-woocommerce'
 										),
 									},
 									el( BlockInspector )

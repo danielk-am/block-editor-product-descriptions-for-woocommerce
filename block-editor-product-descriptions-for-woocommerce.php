@@ -11,7 +11,7 @@
  * Author URI: https://danielk.am
  * License: GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
- * Text Domain: alkamy-product-descriptions-for-woocommerce
+ * Text Domain: block-editor-product-descriptions-for-woocommerce
  * WC requires at least: 11.1
  * WC tested up to: 11.1
  *

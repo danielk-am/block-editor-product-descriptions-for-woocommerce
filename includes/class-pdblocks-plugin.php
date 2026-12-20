@@ -253,7 +253,7 @@ final class PDBlocks_Plugin {
 		self::$editor_support_removed = true;
 		?>
 		<div id="postdivrich" class="postarea">
-			<?php self::render_field( 'content', get_post_field( 'post_content', $post->ID, 'raw' ), __( 'Product description', 'alkamy-product-descriptions-for-woocommerce' ) ); ?>
+			<?php self::render_field( 'content', get_post_field( 'post_content', $post->ID, 'raw' ), __( 'Product description', 'block-editor-product-descriptions-for-woocommerce' ) ); ?>
 		</div>
 		<?php
 	}
@@ -296,7 +296,7 @@ final class PDBlocks_Plugin {
 	 * @param WP_Post $post The product being edited.
 	 */
 	public static function render_short_description_editor( $post ) {
-		self::render_field( 'excerpt', get_post_field( 'post_excerpt', $post->ID, 'raw' ), __( 'Product short description', 'alkamy-product-descriptions-for-woocommerce' ) );
+		self::render_field( 'excerpt', get_post_field( 'post_excerpt', $post->ID, 'raw' ), __( 'Product short description', 'block-editor-product-descriptions-for-woocommerce' ) );
 	}
 
 	/**
@@ -490,7 +490,7 @@ final class PDBlocks_Plugin {
 			PDBLOCKS_VERSION,
 			true
 		);
-		wp_set_script_translations( 'pdblocks-editor', 'alkamy-product-descriptions-for-woocommerce' );
+		wp_set_script_translations( 'pdblocks-editor', 'block-editor-product-descriptions-for-woocommerce' );
 
 		$settings = get_block_editor_settings( array(), new WP_Block_Editor_Context( array( 'post' => $post ) ) );
 
@@ -503,11 +503,11 @@ final class PDBlocks_Plugin {
 				'fields'    => array(
 					'content' => array(
 						'allowedBlockTypes' => self::get_allowed_block_types( 'description' ),
-						'placeholder'       => __( 'Describe this product, or type / to choose a block', 'alkamy-product-descriptions-for-woocommerce' ),
+						'placeholder'       => __( 'Describe this product, or type / to choose a block', 'block-editor-product-descriptions-for-woocommerce' ),
 					),
 					'excerpt' => array(
 						'allowedBlockTypes' => self::get_allowed_block_types( 'short_description' ),
-						'placeholder'       => __( 'Sum this product up, or type / to choose a block', 'alkamy-product-descriptions-for-woocommerce' ),
+						'placeholder'       => __( 'Sum this product up, or type / to choose a block', 'block-editor-product-descriptions-for-woocommerce' ),
 					),
 				),
 			)
