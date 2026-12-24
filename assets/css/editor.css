@@ -183,3 +183,46 @@
 		border-bottom: 1px solid #e0e0e0;
 	}
 }
+
+.pdblocks__footer {
+	box-sizing: border-box;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	flex-wrap: wrap;
+	padding: 8px 14px;
+	border-top: 1px solid #e0e0e0;
+	background: #fcfcfc;
+}
+
+.pdblocks__footer-brand {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	min-width: 0;
+}
+
+.pdblocks__footer-logo {
+	display: block;
+	flex-shrink: 0;
+	opacity: 0.78;
+}
+
+.pdblocks__footer-divider {
+	width: 1px;
+	height: 11px;
+	background: #e0e0e0;
+	flex-shrink: 0;
+}
+
+.pdblocks__footer-plugin,
+.pdblocks__footer-version {
+	font-size: 12px;
+	line-height: 16px;
+	color: #757575;
+}
+
+.pdblocks__footer-version {
+	flex-shrink: 0;
+}

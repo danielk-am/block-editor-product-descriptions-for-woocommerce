@@ -23,6 +23,65 @@
 	const listViewIcon = toolbarIcon( 'M3 6h11v1.5H3V6Zm3.5 5.5h11V13h-11v-1.5ZM21 17H10v1.5h11V17Z' );
 	const undoIcon = toolbarIcon( 'M18.3 11.7c-.6-.6-1.4-.9-2.3-.9H6.7l2.9-3.3-1.1-1-4.5 5L8.5 16l1-1-2.7-2.7H16c.5 0 .9.2 1.3.5 1 1 1 3.4 1 4.5v.3h1.5v-.2c0-1.5 0-4.3-1.5-5.7z' );
 	const redoIcon = toolbarIcon( 'M15.6 6.5l-1.1 1 2.9 3.3H8c-.9 0-1.7.3-2.3.9-1.4 1.5-1.4 4.2-1.4 5.6v.2h1.5v-.3c0-1.1 0-3.5 1-4.5.3-.3.7-.5 1.3-.5h9.2L14.5 15l1.1 1.1 4.6-4.6-4.6-5z' );
+	const alkamyWordmark = el(
+		'svg',
+		{
+			xmlns: 'http://www.w3.org/2000/svg',
+			viewBox: '0 -820 6990 945',
+			height: 12,
+			width: 89,
+			className: 'pdblocks__footer-logo',
+			role: 'img',
+			'aria-label': 'Alkamy',
+		},
+		el(
+			'g',
+			{ transform: 'translate(-52.275 -871.25) scale(10.455)' },
+			el( 'circle', { cx: 14, cy: 14, r: 9, fill: '#16161A' } ),
+			el( 'circle', { cx: 50, cy: 14, r: 9, fill: '#16161A' } ),
+			el( 'circle', { cx: 86, cy: 14, r: 9, fill: '#16161A' } ),
+			el( 'circle', { cx: 14, cy: 50, r: 9, fill: '#16161A' } ),
+			el( 'circle', { cx: 50, cy: 50, r: 12.5, fill: '#9A6F1E' } ),
+			el( 'circle', { cx: 86, cy: 50, r: 9, fill: '#16161A' } ),
+			el( 'circle', { cx: 14, cy: 86, r: 9, fill: '#16161A' } ),
+			el( 'circle', { cx: 50, cy: 86, r: 9, fill: '#16161A' } ),
+			el( 'circle', { cx: 86, cy: 86, r: 9, fill: '#16161A' } )
+		),
+		el(
+			'g',
+			{ transform: 'translate(1603.1 0)' },
+			el( 'path', {
+				transform: 'scale(1 -1)',
+				d: 'M13.9998 0 284.8001 697H363.8007L634.4009 0H523.4L325.2004 549.3987L125.8007 0ZM174.0005 154.7994 205.4008 246.0002H443.2L476.6002 154.7994Z',
+				fill: '#16161A',
+			} ),
+			el( 'path', {
+				transform: 'translate(949 0) scale(1 -1)',
+				d: 'M74.9998 0V697H176.8006V91.2007H483.6003V0Z',
+				fill: '#16161A',
+			} ),
+			el( 'path', {
+				transform: 'translate(1747 0) scale(1 -1)',
+				d: 'M155.4005 217.9998V347.2008L488.7996 697H625.4008ZM74.9998 0V697H176.8006V0ZM507.7997 0 276.2001 366.9995 352.4007 437.6001 627.4008 0Z',
+				fill: '#16161A',
+			} ),
+			el( 'path', {
+				transform: 'translate(2691 0) scale(1 -1)',
+				d: 'M13.9998 0 284.8001 697H363.8007L634.4009 0H523.4L325.2004 549.3987L125.8007 0ZM174.0005 154.7994 205.4008 246.0002H443.2L476.6002 154.7994Z',
+				fill: '#16161A',
+			} ),
+			el( 'path', {
+				transform: 'translate(3640 0) scale(1 -1)',
+				d: 'M74.9998 0V697H224.801L432.0002 161.0009H413.6001L620.7994 697H769.8006V0H667.9998V578.599L676.5999 577.199L472.4006 59.8H373.1998L168.2005 577.199L176.8006 578.599V0Z',
+				fill: '#16161A',
+			} ),
+			el( 'path', {
+				transform: 'translate(4785 0) scale(1 -1)',
+				d: 'M254.9998 0V270.2001L9.1998 697H125.2008L302.8002 371.8009L484.5997 697H600.2006L356.8007 270.2001V0Z',
+				fill: '#16161A',
+			} )
+		)
+	);
 
 	const { Component, createRoot, useEffect, useRef, useState } = wp.element;
 	const { __ } = wp.i18n;
@@ -292,6 +351,33 @@
 										),
 									},
 									el( BlockInspector )
+								)
+						),
+						el(
+							'footer',
+							{ className: 'pdblocks__footer' },
+							el(
+								'div',
+								{ className: 'pdblocks__footer-brand' },
+								alkamyWordmark,
+								el( 'span', {
+									className: 'pdblocks__footer-divider',
+									'aria-hidden': true,
+								} ),
+								el(
+									'span',
+									{ className: 'pdblocks__footer-plugin' },
+									__(
+										'Block Editor Product Descriptions for WooCommerce',
+										'block-editor-product-descriptions-for-woocommerce'
+									)
+								)
+							),
+							settings.version &&
+								el(
+									'span',
+									{ className: 'pdblocks__footer-version' },
+									'v' + settings.version
 								)
 						)
 					)

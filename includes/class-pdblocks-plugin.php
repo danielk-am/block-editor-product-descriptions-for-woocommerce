@@ -498,6 +498,7 @@ final class PDBlocks_Plugin {
 			'pdblocks-editor',
 			'pdblocksSettings',
 			array(
+				'version'   => PDBLOCKS_VERSION,
 				'editor'    => array_intersect_key( $settings, array_flip( self::EDITOR_SETTINGS ) ),
 				'canUpload' => current_user_can( 'upload_files' ),
 				'fields'    => array(
