@@ -3,7 +3,7 @@
  * Plugin Name: Alkamy Block Editor Product Descriptions for WooCommerce
  * Plugin URI: https://github.com/danielk-am/block-editor-product-descriptions-for-woocommerce
  * Description: Enable the block editor (Gutenberg) for WooCommerce product descriptions and short descriptions, without switching the whole product screen.
- * Version: 1.1.4
+ * Version: 1.1.5
  * Requires at least: 7.0
  * Requires PHP: 7.4
  * Requires Plugins: woocommerce
@@ -28,7 +28,7 @@ add_action( 'plugins_loaded', static function () {
 	}
 }, 20 );
 
-define( 'PDBLOCKS_VERSION', '1.1.4' );
+define( 'PDBLOCKS_VERSION', '1.1.5' );
 define( 'PDBLOCKS_PLUGIN_FILE', __FILE__ );
 
 require_once __DIR__ . '/includes/class-pdblocks-plugin.php';
