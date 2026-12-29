@@ -7,6 +7,13 @@ on:
 permissions:
   contents: read
 jobs:
+  compatibility:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: php tests/compatibility.php
   static:
     uses: danielk-am/wp-plugin-qa/.github/workflows/static.yml@main
     with:
