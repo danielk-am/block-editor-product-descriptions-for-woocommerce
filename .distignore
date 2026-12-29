@@ -9,3 +9,6 @@
 /README.md
 *.zip
 .DS_Store
+/AGENTS.md
+/DESIGN.md
+/SECURITY.md

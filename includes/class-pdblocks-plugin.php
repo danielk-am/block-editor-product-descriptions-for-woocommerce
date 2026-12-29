@@ -11,8 +11,6 @@
 
 defined( 'ABSPATH' ) || exit;
 
-use Automattic\WooCommerce\Utilities\FeaturesUtil;
-
 /**
  * Swaps the classic editors for block editors on the product screen.
  */
@@ -103,7 +101,6 @@ final class PDBlocks_Plugin {
 	 * Hook in.
 	 */
 	public static function init() {
-		add_action( 'before_woocommerce_init', array( __CLASS__, 'declare_compatibility' ) );
 		add_filter( 'wp_editor_expand', array( __CLASS__, 'skip_editor_expand' ), 10, 2 );
 		add_action( 'load-post.php', array( __CLASS__, 'watch_classic_save' ) );
 		add_action( 'admin_enqueue_scripts', array( __CLASS__, 'enqueue_assets' ) );
@@ -149,18 +146,6 @@ final class PDBlocks_Plugin {
 		}
 
 		return $data;
-	}
-
-	/**
-	 * The plugin only changes the two description boxes, so orders and checkout are unaffected.
-	 */
-	public static function declare_compatibility() {
-		if ( ! class_exists( FeaturesUtil::class ) ) {
-			return;
-		}
-
-		FeaturesUtil::declare_compatibility( 'custom_order_tables', PDBLOCKS_PLUGIN_FILE, true );
-		FeaturesUtil::declare_compatibility( 'cart_checkout_blocks', PDBLOCKS_PLUGIN_FILE, true );
 	}
 
 	/**
