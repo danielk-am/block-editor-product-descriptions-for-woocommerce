@@ -373,12 +373,62 @@
 									)
 								)
 							),
-							settings.version &&
+							el(
+								'div',
+								{ className: 'pdblocks__footer-meta' },
+								el(
+									'a',
+									{
+										className: 'pdblocks__footer-link',
+										href: 'https://github.com/danielk-am/block-editor-product-descriptions-for-woocommerce#readme',
+										target: '_blank',
+										rel: 'noopener noreferrer',
+									},
+									__(
+										'Help',
+										'block-editor-product-descriptions-for-woocommerce'
+									)
+								),
 								el(
 									'span',
-									{ className: 'pdblocks__footer-version' },
-									'v' + settings.version
-								)
+									{
+										className: 'pdblocks__footer-sep',
+										'aria-hidden': true,
+									},
+									'\u00b7'
+								),
+								el(
+									'a',
+									{
+										className: 'pdblocks__footer-link',
+										href: 'https://github.com/danielk-am/block-editor-product-descriptions-for-woocommerce/releases',
+										target: '_blank',
+										rel: 'noopener noreferrer',
+									},
+									__(
+										'Changelog',
+										'block-editor-product-descriptions-for-woocommerce'
+									)
+								),
+								settings.version &&
+									el(
+										'span',
+										{
+											className: 'pdblocks__footer-sep',
+											'aria-hidden': true,
+										},
+										'\u00b7'
+									),
+								settings.version &&
+									el(
+										'span',
+										{
+											className:
+												'pdblocks__footer-version',
+										},
+										'v' + settings.version
+									)
+							)
 						)
 					)
 				)
