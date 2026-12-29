@@ -5,7 +5,7 @@ Tags: woocommerce, block editor, gutenberg, product description, short descripti
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.5
+Stable tag: 1.1.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -109,6 +109,9 @@ The classic editors come back. Descriptions and short descriptions saved as bloc
 5. The product page, with both descriptions rendered.
 
 == Changelog ==
+
+= 1.1.6 =
+* Add right-aligned Help and Changelog links (linking to GitHub documentation and releases) beside the version number in the embedded editor footer.
 
 = 1.1.5 =
 * Add a quiet Alkamy plugin name and version footer to the embedded description editors.
