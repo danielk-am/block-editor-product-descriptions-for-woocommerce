@@ -5,7 +5,7 @@ Tags: woocommerce, block editor, gutenberg, product description, short descripti
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.6
+Stable tag: 1.1.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -109,6 +109,10 @@ The classic editors come back. Descriptions and short descriptions saved as bloc
 5. The product page, with both descriptions rendered.
 
 == Changelog ==
+
+= 1.1.7 =
+* Declare HPOS and checkout block support once during WooCommerce initialisation to prevent an AJAX warning.
+* Keep the footer links and version together on narrow editor panels.
 
 = 1.1.6 =
 * Add right-aligned Help and Changelog links (linking to GitHub documentation and releases) beside the version number in the embedded editor footer.
