@@ -190,7 +190,8 @@
 	align-items: center;
 	justify-content: space-between;
 	gap: 12px;
-	flex-wrap: wrap;
+	flex-wrap: nowrap;
+	container-type: inline-size;
 	padding: 8px 14px;
 	border-top: 1px solid #e0e0e0;
 	background: #fcfcfc;
@@ -211,9 +212,15 @@
 
 .pdblocks__footer-divider {
 	width: 1px;
-	height: 11px;
+	height: 12px;
 	background: #e0e0e0;
 	flex-shrink: 0;
+}
+
+.pdblocks__footer-plugin {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
 }
 
 .pdblocks__footer-plugin,
@@ -221,11 +228,12 @@
 .pdblocks__footer-meta {
 	font-size: 12px;
 	line-height: 16px;
-	color: #757575;
+	color: #6e6e6e;
 }
 
 .pdblocks__footer-meta {
 	display: inline-flex;
+	flex-shrink: 0;
 	align-items: center;
 	justify-content: flex-end;
 	gap: 6px;
@@ -235,7 +243,7 @@
 
 .pdblocks__footer-link,
 #wpbody-content .pdblocks__footer-link {
-	color: #757575;
+	color: #6e6e6e;
 	text-decoration: none;
 }
 
@@ -255,4 +263,15 @@
 .pdblocks__footer-version {
 	flex-shrink: 0;
 	font-variant-numeric: tabular-nums;
+}
+
+@container (max-width: 360px) {
+	.pdblocks__footer-logo {
+		max-width: 32%;
+	}
+
+	.pdblocks__footer-brand,
+	.pdblocks__footer-meta {
+		gap: 3px;
+	}
 }
